@@ -12,14 +12,14 @@ The bracket fills the gaps beneath and around the board. Cutouts on the undersid
 
 | File | Use |
 |---|---|
-| `Flash Card Bracket.stl` | Standard mods, a little easier to print |
+| `Flash Card Bracket.stl` | Standard flash mods |
 | `Flash Card Bracket - USBC Passthrough.stl` | My USB-C modded backplates |
 
 A STEP file is included: `iPod dual Flash Card Brackets.step`
 
 ## Installation
 
-1. Angle the board so its bottom edge hooks under the two small clips, one at each end.
+1. Angle the PCB so that its bottom edge hooks under the two small clips, one at each end.
 2. Fold the top edge inward, then press firmly until it clicks past the top clip. The chamfer in the middle helps guide it into place.
 
 ## Removing the adapter
